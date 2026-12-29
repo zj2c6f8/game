@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#101b13">
+  <meta name="description" content="Explore an ancient island kingdom in a 3D open-world prototype by NIMSARA.">
+  <title>Sri Lanka: The Ancient Kingdom — NIMSARA</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="loading" class="screen">
+    <div class="loading-card">
+      <div class="kicker">A JOURNEY THROUGH THE ISLAND'S PAST</div>
+      <div class="spinner"></div>
+      <h2>Preparing the ancient kingdom…</h2>
+      <p>Loading the world</p>
+    </div>
+  </div>
+
+  <main id="intro" class="screen hidden">
+    <div class="intro-card">
+      <div class="kicker">A JOURNEY THROUGH THE ISLAND'S PAST</div>
+      <h1>SRI LANKA<br><span>THE ANCIENT KINGDOM</span></h1>
+      <p class="intro-copy">Enter a world inspired by the ancient kingdoms of Sri Lanka. Explore forest paths, reservoirs and stone monuments, and begin your journey as a royal traveller.</p>
+      <div class="developer">A GAME BY <b>NIMSARA</b></div>
+      <button id="startButton" class="gold-button">BEGIN YOUR JOURNEY</button>
+      <p class="small-note">EARLY PLAYABLE BUILD · V1.0</p>
+    </div>
+  </main>
+
+  <section id="pauseMenu" class="screen hidden">
+    <div class="menu-card">
+      <div class="kicker">THE ANCIENT KINGDOM</div>
+      <h2>Journey paused</h2>
+      <button id="resumeButton" class="gold-button">RESUME</button>
+      <p class="small-note">Press ESC to resume</p>
+    </div>
+  </section>
+
+  <div id="hud" class="hidden">
+    <div class="hud-panel brand-panel">
+      <strong>THE ANCIENT KINGDOM</strong>
+      <span>Royal lands · Exploration</span>
+    </div>
+    <div class="hud-panel help-panel">
+      <b>CONTROLS</b>
+      <span>WASD / Arrows · Move</span>
+      <span>Mouse / Drag · Look</span>
+      <span>Space · Jump · E · Horse</span>
+      <span>ESC · Pause</span>
+    </div>
+    <div id="locationLabel" class="location-label">Royal forest</div>
+    <div id="toast" class="toast">Explore the ancient land</div>
+    <div class="crosshair"></div>
+
+    <div class="touch-pad" aria-label="Movement controls">
+      <button data-key="w" class="touch-btn up">▲</button>
+      <button data-key="a" class="touch-btn left">◀</button>
+      <button data-key="s" class="touch-btn down">▼</button>
+      <button data-key="d" class="touch-btn right">▶</button>
+    </div>
+    <div class="touch-actions">
+      <button id="touchJump" class="touch-action">JUMP</button>
+      <button id="touchHorse" class="touch-action">HORSE</button>
+    </div>
+  </div>
+
+  <div id="errorBox" class="error-box hidden"></div>
+  <script type="module" src="./script.js"></script>
+</body>
+</html>
